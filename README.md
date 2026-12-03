@@ -76,5 +76,5 @@ Some projects are commercial or privately maintained. Where source code cannot b
 
 ### 🌐 Connect
 
-- **Website & Portfolio:** [KebleInsyt Technologies](wwww.kebleinsyt.com.ng)
+- **Website & Portfolio:** [KebleInsyt Technologies](https://wwww.kebleinsyt.com.ng)
 - **Location:** Nigeria | Open to international opportunities
