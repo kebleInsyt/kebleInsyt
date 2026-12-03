@@ -76,6 +76,5 @@ Some projects are commercial or privately maintained. Where source code cannot b
 
 ### 🌐 Connect
 
-- **Website:** Kebleinsyt Technologies
-- **Portfolio:** Personal and engineering project showcases
+- **Website & Portfolio:** wwww.kebleinsyt.com.ng
 - **Location:** Nigeria | Open to international opportunities
